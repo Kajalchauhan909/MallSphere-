@@ -1,0 +1,19 @@
+
+#dependencies
+node_modules/
+#environment variables(pwd,keys)
+.env
+.env.local
+.env.production
+#Build output
+build/
+dist/
+#logs
+*.log
+npm-debug.log*
+#os files
+.DS_Store
+Thumb.db
+#editor
+.vscode/
+.idea/
